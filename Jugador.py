@@ -1,6 +1,6 @@
 
 
-from tablero import (
+from Tablero import (
     crear_tablero, mostrar_tablero, aplicar_maestro,
     turno_falsos_maestros, es_victoria,
     MAESTROS, FALSOS_M, APRENDIZ, DEIDAD, NOMBRES,

@@ -30,7 +30,7 @@ NOMBRES = {
 # ─── Tablero ──────────────────────────────────────────────────────────────────
 
 def crear_tablero() -> list[int]:
-    """Baraja las 14 cartas y forma la senda: [Aprendiz, ...14 cartas..., Deidad]."""
+    """Baraja las 14 cartas y forma la senda."""
     cartas = MAESTROS + FALSOS_M          
     random.shuffle(cartas)
     return [APRENDIZ] + cartas + [DEIDAD]
